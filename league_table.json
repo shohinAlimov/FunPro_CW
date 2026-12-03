@@ -1,0 +1,49 @@
+{
+  "league_table": [
+    {
+      "rank": 1,
+      "name": "bandit",
+      "score": 60
+    },
+    {
+      "rank": 2,
+      "name": "Bully",
+      "score": 52
+    },
+    {
+      "rank": 3,
+      "name": "Detective",
+      "score": 46
+    },
+    {
+      "rank": 4,
+      "name": "coin",
+      "score": 39
+    },
+    {
+      "rank": 5,
+      "name": "Forgiver",
+      "score": 33
+    },
+    {
+      "rank": 6,
+      "name": "saint",
+      "score": 33
+    },
+    {
+      "rank": 7,
+      "name": "mirror",
+      "score": 32
+    },
+    {
+      "rank": 8,
+      "name": "my_strategy",
+      "score": 31
+    },
+    {
+      "rank": 9,
+      "name": "grudge",
+      "score": 30
+    }
+  ]
+}
